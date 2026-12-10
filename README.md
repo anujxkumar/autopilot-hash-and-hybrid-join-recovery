@@ -5,6 +5,13 @@
 >
 > **Try it:** [Interactive simulation: Autopilot and Intune enrollment](https://anujxkumar.github.io/autopilot.html), practise the console steps in a safe, modelled environment.
 
+> [!NOTE]
+> **In plain words:** Windows Autopilot lets a brand-new laptop set itself up for work the first time someone signs in, without an IT person touching it. For that to work, Microsoft must already know the laptop's "fingerprint" (its hardware hash). This guide shows how to collect and upload those fingerprints, why a laptop sometimes says "This is not an Autopilot device", and a safe backup route to get devices joined and managed while the problem is fixed.
+>
+> **Who it helps:** Anyone rolling out or re-imaging Windows laptops with Intune.  
+> **What you end up with:** Every device registered with the right profile, and any stragglers joined and enrolled by a repeatable script.  
+> **Real-world size:** 1–2 days of setup, then a few minutes per device. Low to medium risk.
+
 **At a glance**
 
 ```mermaid
