@@ -2,6 +2,24 @@
 
 > **Use this when:** new or re-imaged devices don't get their Autopilot profile (or show "This is not an Autopilot device"), you need hardware hashes without the PowerShell Gallery script, or a batch of hybrid devices must be joined and enrolled manually while the Autopilot issue is worked on.
 > **Platforms:** Windows 10/11 Pro/Enterprise/Education, Microsoft Intune, Windows Autopilot (user-driven, Entra join and hybrid join), Microsoft Graph, Active Directory, Microsoft Entra Connect Sync · **Effort:** 1–2 days + per-device minutes · **Risk:** Low–Medium
+>
+> **Try it:** [Interactive simulation: Autopilot and Intune enrollment](https://anujxkumar.github.io/autopilot.html), practise the console steps in a safe, modelled environment.
+
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Device"] --> B{"Autopilot<br/>profile applied?"}
+  B -- yes --> C["OOBE: Entra or<br/>hybrid join"]
+  B -- no --> D["Collect hardware hash"]
+  D --> E["Import via Graph<br/>or Intune portal"]
+  E --> F["Assign profile<br/>to device group"]
+  F --> C
+  C --> G{"Join works?"}
+  G -- no --> H["Fallback: manual hybrid<br/>join + MDM enroll"]
+  G -- yes --> I["Enrolled in Intune"]
+  H --> I
+```
 
 ## Contents
 - [Repository contents](#repository-contents)
