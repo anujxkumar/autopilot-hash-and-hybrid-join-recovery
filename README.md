@@ -28,6 +28,12 @@ flowchart LR
   H --> I
 ```
 
+## See it in action
+
+[![Windows Autopilot and Intune simulation](https://anujxkumar.github.io/assets/shot-autopilot-brief.jpg)](https://anujxkumar.github.io/autopilot.html)
+
+*Windows Autopilot and Intune simulation. The simulation uses a fictional company (Contoso) and runs in your browser. [Try it yourself](https://anujxkumar.github.io/autopilot.html) (free, no sign-up).*
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
@@ -175,6 +181,16 @@ For batches that must go out before Autopilot is fixed. Bench steps: [`docs/entr
 - [ ] Group tags and profile assignments documented
 - [ ] App registration secret for the import script removed or rotated
 - [ ] Fallback-joined devices listed for future re-provisioning
+
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Autopilot profile status shows "Not assigned"**: The device isn't in a group the deployment profile is assigned to, or the group is assigned with no members.
+- **Error `0x80180014` during Autopilot or Intune enrollment**: Enrollment is blocked, often by device platform restrictions or a device that was deleted but not re-registered.
+- **Error `0x800705b4` or `0x80070774` during Hybrid Azure AD / Entra hybrid join Autopilot**: Timeout reaching a domain controller, or the Intune Connector for Active Directory can't create the computer object.
+- **How to get the hardware hash with `Get-WindowsAutopilotInfo` and import it with Microsoft Graph**: Scripted collection and import steps.
+- **Hybrid join stuck at "Pending" / device not enrolling in Intune**: The manual hybrid join and enrollment fallback in this guide.
 
 ## References
 **Microsoft Learn**
